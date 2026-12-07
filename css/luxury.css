@@ -15,7 +15,7 @@ button{font:inherit}
 .skip-link:focus{transform:translateY(0)}
 .site-header{position:sticky;z-index:20;top:0;background:rgba(244,240,232,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
 .nav-shell{height:76px;max-width:1440px;margin:auto;padding:0 var(--gutter);display:flex;align-items:center;justify-content:space-between}
-.wordmark{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-family:var(--mono);font-size:14px;letter-spacing:.06em}
+.wordmark{display:inline-flex;align-items:center;text-decoration:none;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:0}
 .wordmark span{font-size:17px;font-weight:500}
 .wordmark i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--copper)}
 .primary-nav{display:flex;align-items:center;gap:clamp(18px,3vw,42px)}
@@ -34,15 +34,18 @@ button{font:inherit}
 h1,h2,h3,h4,p{margin-top:0}
 h1,h2,h3{font-weight:400}
 h1,h2{font-family:var(--serif);letter-spacing:-.025em;line-height:1.06}
-h1{max-width:700px;font-size:clamp(48px,5.7vw,78px);margin:0 0 26px}
+h1{max-width:700px;font-size:clamp(42px,5.2vw,70px);margin:0 0 15px}
 h1 em,h2 em,h3 em{color:var(--copper);font-weight:400}
 .hero-lede{font-size:clamp(17px,1.6vw,21px);max-width:580px;line-height:1.55;margin:0;color:#504d4c}
+.hero-role{font:500 14px var(--sans);letter-spacing:.025em;color:var(--copper);margin:0 0 22px}
 .hero-note{font-family:var(--mono);text-transform:uppercase;letter-spacing:.07em;font-size:9px;color:var(--taupe);margin:18px 0 32px}
 .hero-actions{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .button{display:inline-flex;align-items:center;gap:27px;min-height:50px;padding:0 19px;text-decoration:none;font-size:12px;transition:transform .2s,background .2s}
 .button:hover{transform:translateY(-2px)}
 .button-dark{background:var(--forest);color:var(--ivory)}
 .button-dark span{color:var(--champagne);font-size:16px}
+.button-outline{border:1px solid var(--forest);color:var(--forest)}
+.button-outline span{color:var(--copper);font-size:16px}
 .text-link{display:inline-flex;align-items:center;gap:16px;text-decoration:none;font-size:12px;border-bottom:1px solid var(--champagne);padding:0 0 6px;transition:color .2s,border-color .2s}
 .text-link span{color:var(--copper)}
 .text-link:hover{color:var(--copper);border-color:var(--copper)}
@@ -73,7 +76,7 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
 .expertise-head h2 em,.case-heading h2 em{color:var(--champagne)}
 .expertise-head>p,.case-heading>p{font-size:13px;color:rgba(233,226,213,.7);max-width:350px;line-height:1.7;margin:0 0 5px}
 .expertise-list{max-width:var(--content);margin:72px auto 0;border-top:1px solid rgba(233,226,213,.25)}
-.expertise-row{display:grid;grid-template-columns:70px minmax(180px,.8fr) 1.2fr;align-items:center;gap:25px;padding:22px 0;border-bottom:1px solid rgba(233,226,213,.2)}
+.expertise-row{display:grid;grid-template-columns:minmax(180px,.8fr) 1.2fr;align-items:center;gap:25px;padding:22px 0;border-bottom:1px solid rgba(233,226,213,.2)}
 .expertise-row .mono{font-size:9px;color:var(--champagne)}
 .expertise-row h3{font:400 19px var(--serif);margin:0}
 .expertise-row p{font-size:12px;color:rgba(233,226,213,.7);margin:0}
@@ -137,6 +140,9 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
 .contact-grid .eyebrow{color:var(--champagne);font-size:9px;margin-bottom:24px}
 .contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding-bottom:8px}
 .contact-email{font:400 clamp(15px,2vw,23px) var(--serif);text-decoration:none;border-bottom:1px solid rgba(197,167,123,.7);padding-bottom:9px;max-width:100%;overflow-wrap:anywhere}
+.contact-method{display:flex;justify-content:space-between;gap:24px;width:min(100%,460px);padding:12px 0;border-bottom:1px solid rgba(233,226,213,.22);text-decoration:none;font-size:13px}
+.contact-method span{color:rgba(233,226,213,.68);text-align:right;overflow-wrap:anywhere}
+.contact-method:hover span{color:var(--champagne)}
 .contact-email span{color:var(--champagne);font:14px var(--sans);margin-left:8px}
 .contact-github{font-size:11px;text-decoration:none;color:rgba(233,226,213,.72)}
 .site-footer{max-width:var(--content);margin:0 auto;border-top:1px solid rgba(233,226,213,.23);padding:20px 0 8px;display:flex;align-items:center;justify-content:space-between;gap:18px;color:rgba(233,226,213,.62);font:9px var(--mono);letter-spacing:.04em}
@@ -169,10 +175,10 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
   .hero-grid{grid-template-columns:1fr;gap:12px}
   .hero-copy{padding:56px 0 15px}
   .eyebrow{font-size:8px;margin-bottom:22px}
-  h1{font-size:clamp(43px,11vw,64px);margin-bottom:19px}
+  h1{font-size:clamp(38px,10vw,57px);margin-bottom:14px}
   .hero-lede{font-size:17px}
-  .hero-note{font-size:8px;margin-bottom:24px}
-  .hero-actions{gap:18px}
+  .hero-actions{align-items:stretch;flex-direction:column;gap:12px;max-width:260px}
+  .hero-actions .button{justify-content:space-between}
   .button{min-height:48px}
   .hero-portrait{max-width:520px;justify-self:start;margin-top:17px}
   .hero-portrait figcaption{font-size:8px;gap:8px}
@@ -187,8 +193,8 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
   .principles h3{margin:9px 0 4px}
   .expertise-head>p,.case-heading>p,.work-heading>p{max-width:500px}
   .expertise-list{margin-top:42px}
-  .expertise-row{grid-template-columns:32px 1fr;gap:8px 14px;padding:17px 0}
-  .expertise-row p{grid-column:2;font-size:11px}
+  .expertise-row{grid-template-columns:1fr;gap:7px;padding:17px 0}
+  .expertise-row p{font-size:11px}
   .expertise-row h3{font-size:17px}
   .tool-note{line-height:1.7}
   .project-list{margin-top:35px}
@@ -215,12 +221,13 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
   .contact-grid{padding-bottom:65px}
   .contact-grid h2{font-size:clamp(40px,11vw,62px)}
   .contact-actions{padding:10px 0 0}
+  .contact-method{font-size:12px}
   .site-footer{align-items:flex-start;flex-wrap:wrap;font-size:8px;padding-top:16px}
   .site-footer p:last-child{width:100%}
 }
 @media(max-width:380px){
   :root{--gutter:18px}
-  .hero-actions{align-items:flex-start;flex-direction:column}
+  .hero-actions{align-items:stretch;flex-direction:column}
   .hero-portrait figcaption{letter-spacing:.035em}
   .project-links{align-items:flex-start;flex-direction:column}
 }
@@ -234,3 +241,4 @@ h2{font-size:clamp(38px,4.7vw,66px);margin:0}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+

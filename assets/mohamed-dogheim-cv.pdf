@@ -1,0 +1,204 @@
+%PDF-1.4
+%CV Luxe
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 8 0 R >>
+endobj
+7 0 obj
+<< /Length 3975 >>
+stream
+0.09 0.165 0.145 rg
+0 690.89 595.28 151 re f
+0.914 0.886 0.835 rg
+BT /F2 28 Tf 1 0 0 1 47 778.89 Tm (MOHAMED DOGHEIM) Tj ET
+0.773 0.655 0.482 rg
+BT /F1 12 Tf 1 0 0 1 49 753.89 Tm (DATA ANALYST  |  APPLIED AI) Tj ET
+0.914 0.886 0.835 rg
+BT /F1 8.2 Tf 1 0 0 1 49 724.69 Tm (Egypt  |  Phone: +20 1023103801  |  WhatsApp: +20 1554252101) Tj ET
+0.914 0.886 0.835 rg
+BT /F1 8.2 Tf 1 0 0 1 49 707.69 Tm (mohameddogheim9500@gmail.com) Tj ET
+0.914 0.886 0.835 rg
+BT /F1 8.2 Tf 1 0 0 1 49 695.69 Tm (linkedin.com/in/mohamed-dogheim-  |  github.com/Mohamed-do37) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 11.2 Tf 1 0 0 1 48 652.69 Tm (PROFILE) Tj ET
+0.773 0.655 0.482 RG 0.55 w 48 645.89 m 547 645.89 l S
+0.161 0.153 0.173 rg
+BT /F1 9.3 Tf 1 0 0 1 49 626.59 Tm (Data analyst focused on business intelligence and applied AI, with an accounting foundation and project) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 9.3 Tf 1 0 0 1 49 613.59 Tm (work in analytics, machine learning, deep learning, NLP, and predictive modeling. I use Python, SQL, and) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 9.3 Tf 1 0 0 1 49 600.59 Tm (Power BI to prepare data, examine patterns, evaluate models, and communicate findings for business) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 9.3 Tf 1 0 0 1 49 587.59 Tm (decisions.) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 11.2 Tf 1 0 0 1 48 558.69 Tm (SELECTED PROJECTS) Tj ET
+0.773 0.655 0.482 RG 0.55 w 48 551.89 m 547 551.89 l S
+0.161 0.153 0.173 rg
+BT /F2 9.5 Tf 1 0 0 1 49 532.39 Tm (Customer Review Analytics) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 516.69 Tm (RoBERTa-based sentiment classification for Yelp) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 505.39 Tm (reviews, with class-level evaluation and) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 494.09 Tm (decision-support framing.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.1 Tf 1 0 0 1 49 480.89 Tm (Python | PyTorch | NLP) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 9.5 Tf 1 0 0 1 309 532.39 Tm (Logistics Supply Chain Analytics) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 309 516.69 Tm (Shipment data preparation, SQL analysis, and a) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 309 505.39 Tm (documented delay-risk modeling workflow.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.1 Tf 1 0 0 1 309 492.19 Tm (Python | SQL Server | Machine Learning) Tj ET
+0.79 0.76 0.71 RG 0.55 w 49 466.89 m 544 466.89 l S
+0.161 0.153 0.173 rg
+BT /F2 9.5 Tf 1 0 0 1 49 450.39 Tm (Body Performance Analytics) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 434.69 Tm (Classification and broad-jump regression with) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 423.39 Tm (engineered fitness features and model) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 412.09 Tm (interpretation.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.1 Tf 1 0 0 1 49 398.89 Tm (Scikit-learn | XGBoost | SHAP) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 9.5 Tf 1 0 0 1 309 450.39 Tm (Diabetic Retinopathy Classification) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 309 434.69 Tm (Five-grade retinal image classification) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 309 423.39 Tm (prototype with data quality and evaluation) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 309 412.09 Tm (limits documented.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.1 Tf 1 0 0 1 309 398.89 Tm (PyTorch | DenseNet121 | Computer Vision) Tj ET
+0.79 0.76 0.71 RG 0.55 w 49 384.89 m 544 384.89 l S
+0.161 0.153 0.173 rg
+BT /F2 9.5 Tf 1 0 0 1 49 368.39 Tm (Sales Performance Dashboard) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 352.69 Tm (Interactive Power BI reporting for KPI) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.2 Tf 1 0 0 1 49 341.39 Tm (monitoring and business trend exploration.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.1 Tf 1 0 0 1 49 328.19 Tm (Power BI | DAX | Power Query) Tj ET
+0.79 0.76 0.71 RG 0.55 w 48 39 m 547 39 l S
+0.463 0.42 0.369 rg
+BT /F1 7.2 Tf 1 0 0 1 48 22.8 Tm (MOHAMED DOGHEIM) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.2 Tf 1 0 0 1 478 22.8 Tm (CURRICULUM VITAE) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Length 3817 >>
+stream
+0.09 0.165 0.145 rg
+0 741.89 595.28 100 re f
+0.914 0.886 0.835 rg
+BT /F2 23 Tf 1 0 0 1 48 786.89 Tm (EDUCATION & CAPABILITIES) Tj ET
+0.773 0.655 0.482 rg
+BT /F1 9 Tf 1 0 0 1 50 762.89 Tm (MOHAMED DOGHEIM  |  DATA ANALYST - APPLIED AI) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 11.2 Tf 1 0 0 1 48 702.69 Tm (EDUCATION & TRAINING) Tj ET
+0.773 0.655 0.482 RG 0.55 w 48 695.89 m 547 695.89 l S
+0.463 0.42 0.369 rg
+BT /F1 8 Tf 1 0 0 1 49 677.89 Tm (DEC 2025 - PRESENT) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 11 Tf 1 0 0 1 49 660.89 Tm (Diploma in Applied AI and Data Analytics) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 9 Tf 1 0 0 1 49 645.89 Tm (Digital Pioneers Initiative \(Digilians\) | MCIT, Egypt) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.8 Tf 1 0 0 1 49 631.09 Tm (Focus areas: data analytics, machine) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.8 Tf 1 0 0 1 49 619.09 Tm (learning, deep learning, NLP, and applied AI) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.8 Tf 1 0 0 1 49 607.09 Tm (projects.) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 8 Tf 1 0 0 1 49 583.89 Tm (SEP 2019 - JUN 2023) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 11 Tf 1 0 0 1 49 566.89 Tm (Bachelor of Commerce, Accounting) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 9 Tf 1 0 0 1 49 551.89 Tm (Faculty of Commerce | Tanta University | Grade: Good) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 11.2 Tf 1 0 0 1 319 702.69 Tm (CERTIFICATIONS) Tj ET
+0.773 0.655 0.482 RG 0.55 w 319 695.89 m 546 695.89 l S
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 674.29 Tm (Microsoft Certified: Power BI Data Analyst) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 662.29 Tm (Associate \(PL-300\)) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 638.29 Tm (Microsoft Certified: Azure Data) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 626.29 Tm (Fundamentals \(DP-900\)) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 602.29 Tm (Data Analyst L1 - Coursera / Google.) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 319 590.29 Tm (Completed April 10, 2026.) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 11.2 Tf 1 0 0 1 48 519.69 Tm (TECHNICAL SKILLS) Tj ET
+0.773 0.655 0.482 RG 0.55 w 48 512.89 m 547 512.89 l S
+0.161 0.153 0.173 rg
+BT /F2 9.4 Tf 1 0 0 1 49 493.49 Tm (Analytics) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.7 Tf 1 0 0 1 49 480.19 Tm (Python, Pandas, NumPy, SQL, Excel, data cleaning, EDA, statistical analysis) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 9.4 Tf 1 0 0 1 49 454.49 Tm (Business intelligence) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.7 Tf 1 0 0 1 49 441.19 Tm (Power BI, Tableau, DAX, Power Query, KPI development, dashboards, data storytelling) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 9.4 Tf 1 0 0 1 49 415.49 Tm (Applied AI) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.7 Tf 1 0 0 1 49 402.19 Tm (Regression, classification, clustering, model evaluation, deep learning, NLP) Tj ET
+0.161 0.153 0.173 rg
+BT /F2 9.4 Tf 1 0 0 1 49 376.49 Tm (Data management) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.7 Tf 1 0 0 1 49 363.19 Tm (Relational databases, data modeling, joins, views, aggregations, data transformation) Tj ET
+0.79 0.76 0.71 RG 0.55 w 48 342.89 m 547 342.89 l S
+0.09 0.165 0.145 rg
+BT /F2 10.4 Tf 1 0 0 1 49 320.49 Tm (PROFESSIONAL STRENGTHS) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 49 304.29 Tm (Business awareness | Clear communication | Data storytelling | Collaboration | Task) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.6 Tf 1 0 0 1 49 292.29 Tm (prioritization | Attention to detail | Continuous learning) Tj ET
+0.09 0.165 0.145 rg
+BT /F2 10.4 Tf 1 0 0 1 49 265.49 Tm (LANGUAGES) Tj ET
+0.161 0.153 0.173 rg
+BT /F1 8.8 Tf 1 0 0 1 49 249.09 Tm (Arabic - Native     |     English - Good \(reading, writing, speaking\)) Tj ET
+0.79 0.76 0.71 RG 0.55 w 48 39 m 547 39 l S
+0.463 0.42 0.369 rg
+BT /F1 7.2 Tf 1 0 0 1 48 22.8 Tm (MOHAMED DOGHEIM) Tj ET
+0.463 0.42 0.369 rg
+BT /F1 7.2 Tf 1 0 0 1 478 22.8 Tm (CURRICULUM VITAE) Tj ET
+
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000018 00000 n 
+0000000067 00000 n 
+0000000130 00000 n 
+0000000272 00000 n 
+0000000369 00000 n 
+0000000471 00000 n 
+0000000613 00000 n 
+0000004640 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8509
+%%EOF
