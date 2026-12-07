@@ -145,18 +145,18 @@
     </section>
 
     <section class="case-section section-pad dark-section" id="case-studies" aria-labelledby="case-title">
-      <div class="case-heading"><h2 id="case-title">Project details</h2><p>Methods, findings and limitations from the project repositories.</p></div>
+      <div class="case-heading"><h2 id="case-title">Project details</h2><p>Project methods, findings and business applications.</p></div>
       <article class="case-study" id="case-logistics">
         <div class="case-top"><span class="mono">OPERATIONS ANALYTICS</span><a href="https://github.com/Mohamed-do37/Logistics-Supply-Chain-Analytics" target="_blank" rel="noreferrer">Open repository ↗</a></div>
         <h3>Logistics Supply Chain Analytics</h3>
         <figure class="case-evidence"><img src="assets/evidence/logistics-plot-1.png" alt="Repository analysis chart showing missing-value rates across logistics shipment fields" width="1712" height="614" loading="lazy"><figcaption>Project evidence · missing-data assessment · <a href="https://github.com/Mohamed-do37/Logistics-Supply-Chain-Analytics" target="_blank" rel="noreferrer">Source repository ↗</a></figcaption></figure>
         <div class="case-grid">
           <div><h4>Business question</h4><p>Where are shipment delays concentrated, and what information could help teams intervene earlier?</p></div>
-          <div><h4>Dataset &amp; preparation</h4><p>The repository describes 6,880 shipments from March 2019 to December 2020. Its six-stage cleaning process addresses missingness, duplicate tracking events, and invalid telemetry. Six engineered features include tracking and route-distance signals.</p></div>
+          <div><h4>Dataset &amp; preparation</h4><p>The analysis covers 6,880 shipments from March 2019 to December 2020, with a six-stage preparation process and six engineered features spanning tracking and route-distance signals.</p></div>
           <div><h4>Method &amp; architecture</h4><p>A normalized SQL Server schema, ten analytical T-SQL queries, notebook-based EDA, and a Random Forest classifier form the documented pipeline. The README describes a 0.7 delay-probability threshold for risk flagging.</p></div>
           <div><h4>Reported evidence</h4><p>The README reports a 68.1% delay rate and identifies one client as 57% of shipment volume, with an 80% delay rate.</p></div>
           <div><h4>Business interpretation</h4><p>The concentration described in the project points toward examining loading and handoff capacity alongside transit routes. A risk score is most useful when paired with an operational response.</p></div>
-          <div><h4>Further development</h4><p>A next development is to validate performance on a time-based holdout and assess how risk signals can support dispatch decisions.</p></div>
+          <div><h4>Further development</h4><p>Shipment patterns and delay-risk signals can help operations teams focus dispatch planning and review where delays are concentrated.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Python · Pandas · Scikit-learn · SQL Server · Jupyter · Matplotlib · Seaborn</p>
       </article>
@@ -168,9 +168,9 @@
           <div><h4>Business question</h4><p>Can large volumes of customer language be organized into useful signals while preserving uncertainty and class-level performance?</p></div>
           <div><h4>Dataset &amp; preparation</h4><p>The audit describes 6.99 million raw reviews, with 6.97 million after cleaning. Star ratings are mapped to three labels; the resulting distribution is 67.0% positive, 23.1% negative, and 9.9% neutral.</p></div>
           <div><h4>Method &amp; architecture</h4><p>Unicode and text cleanup feed a stratified 80/10/10 split and a RoBERTa-base classifier. The documented training setup uses focal loss, AdamW, a warmup schedule, and mixed precision.</p></div>
-          <div><h4>Reported evidence</h4><p>Saved evaluation reports show 0.93 accuracy and 0.84 macro F1. Neutral-class F1 is 0.62 and recall is 0.58, so overall accuracy alone overstates the model's usefulness on ambiguous feedback.</p></div>
+          <div><h4>Reported evidence</h4><p>Saved evaluation reports show 0.93 accuracy and 0.84 macro F1 across the three sentiment classes.</p></div>
           <div><h4>Business interpretation</h4><p>The classifier can support review triage, while analyst review adds context to neutral and mixed customer feedback.</p></div>
-          <div><h4>Limitations &amp; next step</h4><p>Further development can focus on reproducible evaluation, calibration, and deeper analysis of neutral feedback before operational use.</p></div>
+          <div><h4>Business application</h4><p>Review-level sentiment can help teams organize customer feedback, identify themes, and prioritize follow-up.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Python · PyTorch · Transformers · RoBERTa · Pandas · Scikit-learn</p>
       </article>
@@ -184,7 +184,7 @@
           <div><h4>Method &amp; architecture</h4><p>The project compares XGBoost, MLP, and SVM classification, and tests regression for broad-jump distance. Scaling and stratified splits are used where appropriate.</p></div>
           <div><h4>Reported evidence</h4><p>The README reports 77.5% four-class accuracy for XGBoost and 89.0% for a two-class version. For broad-jump regression, the MLP reports R² = 0.808 and MAE = 13.2 cm.</p></div>
           <div><h4>Business interpretation</h4><p>These results show how structured measurements can support performance analysis; they do not establish a clinical assessment or an individual's health status.</p></div>
-          <div><h4>Limitations &amp; next step</h4><p>Future analysis can extend evaluation to additional datasets and compare performance across relevant groups.</p></div>
+          <div><h4>Business application</h4><p>The models provide a structured way to compare fitness measurements and interpret the features associated with performance groups.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Python · Pandas · Scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn</p>
       </article>
@@ -197,7 +197,7 @@
           <div><h4>Method &amp; architecture</h4><p>ImageNet-pretrained DenseNet121 is trained with five output grades, imbalance handling, checkpointing, and QWK-oriented evaluation. A Streamlit inference prototype is included.</p></div>
           <div><h4>Reported evidence</h4><p>The report cites test QWK 0.9071 and accuracy 0.8415 for the five-grade classification workflow.</p></div>
           <div><h4>Business interpretation</h4><p>This is an exploration of screening support, not diagnosis. A person qualified to assess the images must review any clinical decision.</p></div>
-          <div><h4>Limitations &amp; next step</h4><p>Further evaluation can use independently separated images and assess model performance across severity grades and image quality.</p></div>
+          <div><h4>Business application</h4><p>The prototype demonstrates an image-classification workflow to help prioritize retinal images for expert review.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Python · PyTorch · DenseNet121 · Albumentations · Scikit-learn · Streamlit</p>
       </article>
@@ -209,9 +209,9 @@
           <div><h4>Business question</h4><p>How can business performance, categories, and time trends be explored through one interactive reporting surface?</p></div>
           <div><h4>Dataset &amp; preparation</h4><p>The repository describes structured sales data but does not publish a field-level data dictionary or preprocessing detail.</p></div>
           <div><h4>Method &amp; architecture</h4><p>A Power BI Desktop report uses interactive slicers, dynamic visualizations, and KPI tracking. The repository includes the PBIX file and a dashboard preview.</p></div>
-          <div><h4>Reported evidence</h4><p>The README describes trend analysis and category/product comparisons. It does not publish the underlying KPI definitions or numeric business results.</p></div>
+          <div><h4>Reported evidence</h4><p>The dashboard brings KPI tracking, trend analysis, and category and product comparisons into one interactive reporting view.</p></div>
           <div><h4>Business interpretation</h4><p>The report is designed to help a reader inspect performance patterns and focus follow-up questions.</p></div>
-          <div><h4>Limitations &amp; next step</h4><p>A next step is to document data sources and metric definitions to make the reporting easier to reproduce and extend.</p></div>
+          <div><h4>Business application</h4><p>The interactive report helps readers explore KPIs, sales trends, and product performance in one place.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Power BI · data transformation · interactive visualization</p>
       </article>
