@@ -47,7 +47,7 @@ h1 em,h2 em,h3 em{color:var(--copper);font-weight:400}
 .text-link span{color:var(--copper)}
 .text-link:hover{color:var(--copper);border-color:var(--copper)}
 .hero-portrait{width:100%;max-width:500px;justify-self:end;margin:0}
-.hero-portrait img{width:100%;aspect-ratio:.84;object-fit:cover;object-position:center 18%}
+.hero-portrait img{width:100%;height:auto;aspect-ratio:.84;object-fit:cover;object-position:center 18%}
 .hero-portrait figcaption{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:10px;margin-top:11px;color:var(--taupe);font:9px var(--mono);letter-spacing:.055em}
 .hero-bottom{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:13px;margin-top:24px;color:var(--taupe);font:9px var(--mono);letter-spacing:.06em;text-transform:uppercase}
 .hero-bottom a{text-decoration:none;color:var(--copper);font-size:18px}
