@@ -169,7 +169,7 @@
           <div><h4>Dataset &amp; preparation</h4><p>The audit describes 6.99 million raw reviews, with 6.97 million after cleaning. Star ratings are mapped to three labels; the resulting distribution is 67.0% positive, 23.1% negative, and 9.9% neutral.</p></div>
           <div><h4>Method &amp; architecture</h4><p>Unicode and text cleanup feed a stratified 80/10/10 split and a RoBERTa-base classifier. The documented training setup uses focal loss, AdamW, a warmup schedule, and mixed precision.</p></div>
           <div><h4>Reported evidence</h4><p>Saved evaluation reports show 0.93 accuracy and 0.84 macro F1. Neutral-class F1 is 0.62 and recall is 0.58, so overall accuracy alone overstates the model's usefulness on ambiguous feedback.</p></div>
-          <div><h4>Business interpretation</h4><p>The classifier can support coarse review triage, but review-star labels are imperfect proxies for customer meaning. Neutral and mixed feedback should remain visible to analysts.</p></div>
+          <div><h4>Business interpretation</h4><p>The classifier can support review triage, while analyst review adds context to neutral and mixed customer feedback.</p></div>
           <div><h4>Limitations &amp; next step</h4><p>Further development can focus on reproducible evaluation, calibration, and deeper analysis of neutral feedback before operational use.</p></div>
         </div>
         <p class="case-stack"><span>Stack</span> Python · PyTorch · Transformers · RoBERTa · Pandas · Scikit-learn</p>
@@ -219,7 +219,7 @@
 
     <section class="background-section section-pad" id="background" aria-labelledby="background-title">
       <div class="background-grid">
-        <div><h2 id="background-title">Education &amp; training</h2><p class="background-intro">Accounting education and applied AI training inform how I examine business questions.</p></div>
+        <div><h2 id="background-title">Education &amp; training</h2><p class="background-intro">Applied AI and data analytics are central to how I examine business questions and develop decision support.</p></div>
         <div class="background-details">
           <article class="background-item"><p class="mono">DEC 2025 — PRESENT</p><h3>Diploma in Applied AI and Data Analytics</h3><p class="muted">Digital Pioneers Initiative (Digilians) · MCIT, Egypt</p><p>Focus areas: data analytics, machine learning, deep learning, NLP, and applied AI projects.</p></article>
           <article class="background-item"><p class="mono">SEP 2019 — JUN 2023</p><h3>Bachelor of Commerce, Accounting</h3><p class="muted">Faculty of Commerce · Tanta University</p><p>Grade: Good.</p></article>
