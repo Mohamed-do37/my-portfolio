@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" role="img" aria-labelledby="title desc">
+  <title id="title">Human performance analytics illustration</title><desc id="desc">A moving figure is framed by measurement arcs and quiet data marks.</desc>
+  <rect width="960" height="660" fill="#e9e2d5"/>
+  <path d="M0 540H960" stroke="#766b5e" stroke-opacity=".3"/>
+  <g fill="none" stroke="#172a25" stroke-opacity=".24">
+    <circle cx="478" cy="330" r="260"/><circle cx="478" cy="330" r="205"/><circle cx="478" cy="330" r="145"/>
+  </g>
+  <path d="M478 70v90m0 340v90M218 330h95m330 0h99" stroke="#b36a4d" stroke-width="2"/>
+  <path d="M337 448c36-70 48-141 95-213l67 38-31 83 83 70-38 52-113-77-36 104z" fill="#172a25"/>
+  <circle cx="452" cy="203" r="31" fill="#b36a4d"/>
+  <path d="m430 279-68 80-59-14 9-28 41 7 48-84m86 1 62 53 61 4-3 31-78-5-70-51" fill="none" stroke="#172a25" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m451 476-65 92m132-88 52 91" stroke="#172a25" stroke-width="19" stroke-linecap="round"/>
+  <g fill="#b36a4d"><circle cx="260" cy="180" r="5"/><circle cx="713" cy="202" r="5"/><circle cx="713" cy="464" r="5"/><circle cx="255" cy="465" r="5"/></g>
+  <g stroke="#766b5e" stroke-width="2" opacity=".52"><path d="M95 585v-27m30 27v-42m30 42v-19m30 19v-54m590 54v-35m30 35v-60m30 60v-24m30 24v-45"/></g>
+</svg>
+
